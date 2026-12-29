@@ -1,0 +1,31 @@
+﻿# Ambientes Python / Node e caches
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.log
+
+# Builds, backups e binarios (publicar apenas via GitHub Releases)
+build/
+dist/
+backups/
+*.exe
+*.zip
+*.bak
+*.bak-*
+
+# Base de dados local, configuracoes e segredos (NUNCA publicar)
+data/
+*.db
+*.sqlite*
+.env
+.env.*
+
+# Sistema operativo / editor
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
